@@ -3,7 +3,7 @@
 Code accompanying "An Enhanced Construction of Completely Independent
 Spanning Trees in Dense Gaussian Networks" (Z. Hussain and F. AlAzemi).
 
-Requires Python 3.9 or later; no third-party packages.
+Requires Python 3.9 or later.
 
 | File | Purpose | Manuscript |
 |---|---|---|
